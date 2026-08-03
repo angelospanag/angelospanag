@@ -69,6 +69,7 @@ Building high-traffic distributed systems for sports data, fintech, security, an
 
 **Active**
 
+- **[diktyon](https://github.com/angelospanag/diktyon)** — UK corporate intelligence graph explorer, mapping company officers and PSCs as an interactive corkboard (Go/Huma/Redis + Next.js)
 - **[riffle](https://github.com/angelospanag/riffle)** — self-hosted RSS aggregator (Go/Huma/PostgreSQL + Next.js)
 - **[my-personal-site](https://github.com/angelospanag/my-personal-site)** — source for [angelospanag.me](https://www.angelospanag.me/) (Hugo + Go)
 - **[mind-the-gap-extension](https://github.com/angelospanag/mind-the-gap-extension)** — real-time London transport disruption alerts
