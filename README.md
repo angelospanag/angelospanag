@@ -7,7 +7,7 @@ Building high-traffic distributed systems for sports data, fintech, security, an
 
 - 💡 Specialise in Go and Python for high-traffic, distributed backend systems
 - 🏗️ Strong track record architecting scalable, cloud-native solutions on AWS
-- 🐹 Go 1.26 — Huma (code-first OpenAPI), `sqlc`, `goose`, `golangci-lint`
+- 🐹 Go 1.27 — Huma (code-first OpenAPI), `sqlc`, `goose`, `golangci-lint`
 - 🐍 Python 3.14 — FastAPI, `uv` / `ruff` / `ty` / `pytest`
 - 📝 Website: **[angelospanag.me](https://www.angelospanag.me/)**
 - 🌍 Bilingual English, professional French, native Greek
