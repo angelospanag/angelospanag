@@ -69,9 +69,9 @@ Building high-traffic distributed systems for sports data, fintech, security, an
 
 **Active**
 
-- **[diktyon](https://github.com/angelospanag/diktyon)** — UK corporate intelligence graph explorer, mapping company officers and PSCs as an interactive corkboard (Go 1.27/Huma/Redis + Next.js/Bun 1.4). Live at **[diktyon.angelospanag.me](https://diktyon.angelospanag.me)**
+- **[diktyon](https://github.com/angelospanag/diktyon)** — UK corporate intelligence graph explorer, mapping company officers and PSCs as an interactive corkboard (Go 1.27/Huma/Redis + Next.js/Bun 1.4).
 - **[riffle](https://github.com/angelospanag/riffle)** — self-hosted RSS aggregator (Go 1.27/Huma/PostgreSQL + Next.js/Bun 1.4)
-- **[panoptes](https://github.com/angelospanag/panoptes)** — a privacy/surveillance art piece showing visitors exactly what their browser silently reveals about them (vanilla JS, zero third-party calls). Live at **[panoptes.angelospanag.me](https://panoptes.angelospanag.me)**
+- **[panoptes](https://github.com/angelospanag/panoptes)** — a privacy/surveillance art piece showing visitors exactly what their browser silently reveals about them (vanilla JS, zero third-party calls).
 - **[my-personal-site](https://github.com/angelospanag/my-personal-site)** — source for [angelospanag.me](https://www.angelospanag.me/) (Hugo + Go)
 - **[mind-the-gap-extension](https://github.com/angelospanag/mind-the-gap-extension)** — real-time London transport disruption alerts
 - **[dotfiles](https://github.com/angelospanag/dotfiles)** — personal shell config
