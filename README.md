@@ -76,6 +76,7 @@ Building high-traffic distributed systems for sports data, fintech, security, an
 - **[desktop-ui-comparison](https://github.com/angelospanag/desktop-ui-comparison)** — the same small weather app built in Rust + GPUI and C# + Avalonia, with benchmarks comparing them
 - **[my-personal-site](https://github.com/angelospanag/my-personal-site)** — source for [angelospanag.me](https://www.angelospanag.me/) (Hugo + Go)
 - **[mind-the-gap-extension](https://github.com/angelospanag/mind-the-gap-extension)** — real-time London transport disruption alerts
+- **[cookie-auto-clear](https://github.com/angelospanag/cookie-auto-clear)** — Safari extension that deletes a site's cookies once its last tab closes, unless whitelisted (JavaScript, Manifest V3)
 - **[dotfiles](https://github.com/angelospanag/dotfiles)** — personal shell config
 
 **FastAPI / Go experiments**
