@@ -72,7 +72,7 @@ Building high-traffic distributed systems for sports data, fintech, security, an
 - **[diktyon](https://github.com/angelospanag/diktyon)** — UK corporate intelligence graph explorer, mapping company officers and PSCs as an interactive corkboard (Go 1.27/Huma/Redis + Next.js/Bun 1.4).
 - **[riffle](https://github.com/angelospanag/riffle)** — self-hosted RSS aggregator (Go 1.27/Huma/PostgreSQL + Next.js/Bun 1.4)
 - **[panoptes](https://github.com/angelospanag/panoptes)** — a privacy/surveillance art piece showing visitors exactly what their browser silently reveals about them (vanilla JS, zero third-party calls).
-- **[Goggles](https://github.com/angelospanag/Goggles)** — native, cross-platform GOG.com client built from scratch, including the download/manifest engine (Go 1.27 + [mygo](https://mygo.run) native UI).
+- **[goggles](https://github.com/angelospanag/goggles)** — native, cross-platform GOG.com client built from scratch, including the download/manifest engine (Go 1.27 + [mygo](https://mygo.run) native UI).
 - **[desktop-ui-comparison](https://github.com/angelospanag/desktop-ui-comparison)** — the same small weather app built in Rust + GPUI and C# + Avalonia, with benchmarks comparing them
 - **[my-personal-site](https://github.com/angelospanag/my-personal-site)** — source for [angelospanag.me](https://www.angelospanag.me/) (Hugo + Go)
 - **[mind-the-gap-extension](https://github.com/angelospanag/mind-the-gap-extension)** — real-time London transport disruption alerts ([Chrome Web Store](https://chromewebstore.google.com/detail/mind-the-gap/bgobdjpalakpclmeioalmgpncggedehl))
