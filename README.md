@@ -8,7 +8,7 @@ Building high-traffic distributed systems for sports data, fintech, security, an
 - 💡 Specialise in Go and Python for high-traffic, distributed backend systems
 - 🏗️ Strong track record architecting scalable, cloud-native solutions on AWS
 - 🐹 Go 1.27 — Huma (code-first OpenAPI), `sqlc`, `goose`, `golangci-lint`
-- 🐍 Python 3.14 — FastAPI, `uv` / `ruff` / `ty` / `pytest`
+- 🐍 Python 3.15 — FastAPI, `uv` / `ruff` / `ty` / `pytest`
 - 📝 Website: **[angelospanag.me](https://www.angelospanag.me/)**
 - 🌍 Bilingual English, professional French, native Greek
 - 🤖 I use Claude Code daily to accelerate backend development, debugging, and code review
@@ -69,8 +69,8 @@ Building high-traffic distributed systems for sports data, fintech, security, an
 
 **Active**
 
-- **[diktyon](https://github.com/angelospanag/diktyon)** — UK corporate intelligence graph explorer, mapping company officers and PSCs as an interactive corkboard (Go 1.27/Huma/Redis + Next.js/Bun 1.4).
-- **[riffle](https://github.com/angelospanag/riffle)** — self-hosted RSS aggregator (Go 1.27/Huma/PostgreSQL + Next.js/Bun 1.4)
+- **[diktyon](https://github.com/angelospanag/diktyon)** — UK corporate intelligence graph explorer, mapping company officers and PSCs as an interactive corkboard (Go 1.27/Huma/Redis + Next.js/Bun 1.5).
+- **[riffle](https://github.com/angelospanag/riffle)** — self-hosted RSS aggregator (Go 1.27/Huma/PostgreSQL + Next.js/Bun 1.5)
 - **[panoptes](https://github.com/angelospanag/panoptes)** — a privacy/surveillance art piece showing visitors exactly what their browser silently reveals about them (vanilla JS, zero third-party calls).
 - **[goggles](https://github.com/angelospanag/goggles)** — native, cross-platform GOG.com client built from scratch, including the download/manifest engine (Go 1.27 + [mygo](https://mygo.run) native UI).
 - **[desktop-ui-comparison](https://github.com/angelospanag/desktop-ui-comparison)** — the same small weather app built in Rust + GPUI and C# + Avalonia, with benchmarks comparing them
