@@ -78,18 +78,26 @@ Building high-traffic distributed systems for sports data, fintech, security, an
 - **[cookie-auto-clear](https://github.com/angelospanag/cookie-auto-clear)** — Safari extension that deletes a site's cookies once its last tab closes, unless whitelisted (JavaScript, Manifest V3)
 - **[dotfiles](https://github.com/angelospanag/dotfiles)** — personal shell config
 
-**FastAPI / Go experiments**
+**Go experiments**
+
+- **[companies-house-neo4j-go](https://github.com/angelospanag/companies-house-neo4j-go)** — UK company ownership graphs in Neo4j, following corporate officers and PSCs recursively (Go 1.27 + Neo4j driver v6)
+- **[image-mosaic-generator](https://github.com/angelospanag/image-mosaic-generator)** — photo mosaics from smaller images, built in parallel on every CPU core (Go 1.27)
+- **[go-kafka-websockets](https://github.com/angelospanag/go-kafka-websockets)** — Kafka → WebSocket → UI pipeline
+- **[go-gin-cognito-jwt-verification](https://github.com/angelospanag/go-gin-cognito-jwt-verification)** — Cognito JWT verification with Gin
+- **[throttle-api-using-kafka-poc](https://github.com/angelospanag/throttle-api-using-kafka-poc)** ![stars](https://img.shields.io/github/stars/angelospanag/throttle-api-using-kafka-poc?style=social) — API throttling with Kafka
+
+**Python experiments**
 
 - **[fastapi-uv-starter](https://github.com/angelospanag/fastapi-uv-starter)** ![stars](https://img.shields.io/github/stars/angelospanag/fastapi-uv-starter?style=social) — FastAPI + `uv` starter template
 - **[fastapi-htmx-tailwind](https://github.com/angelospanag/fastapi-htmx-tailwind)** ![stars](https://img.shields.io/github/stars/angelospanag/fastapi-htmx-tailwind?style=social) — tabbed UI with FastAPI + HTMX
 - **[fastapi-podman](https://github.com/angelospanag/fastapi-podman)** ![stars](https://img.shields.io/github/stars/angelospanag/fastapi-podman?style=social) — FastAPI in Podman with Poetry
 - **[document-ai](https://github.com/angelospanag/document-ai)** — PDF/DOCX summarization & Q&A via local LLM (Ollama)
-- **[fastapi-kafka-websockets](https://github.com/angelospanag/fastapi-kafka-websockets)** ![stars](https://img.shields.io/github/stars/angelospanag/fastapi-kafka-websockets?style=social) / **[go-kafka-websockets](https://github.com/angelospanag/go-kafka-websockets)** — Kafka → WebSocket → UI pipelines
-- **[python-fastapi-cognito-jwt-verification](https://github.com/angelospanag/python-fastapi-cognito-jwt-verification)** ![stars](https://img.shields.io/github/stars/angelospanag/python-fastapi-cognito-jwt-verification?style=social) / **[go-gin-cognito-jwt-verification](https://github.com/angelospanag/go-gin-cognito-jwt-verification)** — Cognito JWT verification examples
-- **[companies-house-neo4j-go](https://github.com/angelospanag/companies-house-neo4j-go)** — UK company ownership graphs in Neo4j, following corporate officers and PSCs recursively (Go 1.27 + Neo4j driver v6)
-- **[throttle-api-using-kafka-poc](https://github.com/angelospanag/throttle-api-using-kafka-poc)** ![stars](https://img.shields.io/github/stars/angelospanag/throttle-api-using-kafka-poc?style=social) — API throttling with Kafka
-- **[vite-tanstack-orval-example](https://github.com/angelospanag/vite-tanstack-orval-example)** — Vite + TanStack Router/Query + Orval
-- **[image-mosaic-generator](https://github.com/angelospanag/image-mosaic-generator)** — photo mosaics from smaller images, built in parallel on every CPU core (Go 1.27)
+- **[fastapi-kafka-websockets](https://github.com/angelospanag/fastapi-kafka-websockets)** ![stars](https://img.shields.io/github/stars/angelospanag/fastapi-kafka-websockets?style=social) — Kafka → WebSocket → UI pipeline
+- **[python-fastapi-cognito-jwt-verification](https://github.com/angelospanag/python-fastapi-cognito-jwt-verification)** ![stars](https://img.shields.io/github/stars/angelospanag/python-fastapi-cognito-jwt-verification?style=social) — Cognito JWT verification with FastAPI
+
+**Other experiments**
+
+- **[vite-tanstack-orval-example](https://github.com/angelospanag/vite-tanstack-orval-example)** — Vite + TanStack Router/Query + Orval (TypeScript)
 
 **Archival**
 
