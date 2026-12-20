@@ -73,7 +73,6 @@ Building high-traffic distributed systems for sports data, fintech, security, an
 - **[riffle](https://github.com/angelospanag/riffle)** — self-hosted RSS aggregator (Go 1.27/Huma/PostgreSQL + Next.js/Bun 1.5)
 - **[panoptes](https://github.com/angelospanag/panoptes)** — a privacy/surveillance art piece showing visitors exactly what their browser silently reveals about them (vanilla JS, zero third-party calls).
 - **[goggles](https://github.com/angelospanag/goggles)** — native, cross-platform GOG.com client built from scratch, including the download/manifest engine (Go 1.27 + [mygo](https://mygo.run) native UI).
-- **[desktop-ui-comparison](https://github.com/angelospanag/desktop-ui-comparison)** — the same small weather app built in Rust + GPUI and C# + Avalonia, with benchmarks comparing them
 - **[my-personal-site](https://github.com/angelospanag/my-personal-site)** — source for [angelospanag.me](https://www.angelospanag.me/) (Hugo + Go)
 - **[mind-the-gap-extension](https://github.com/angelospanag/mind-the-gap-extension)** — real-time London transport disruption alerts ([Chrome Web Store](https://chromewebstore.google.com/detail/mind-the-gap/bgobdjpalakpclmeioalmgpncggedehl))
 - **[cookie-auto-clear](https://github.com/angelospanag/cookie-auto-clear)** — Safari extension that deletes a site's cookies once its last tab closes, unless whitelisted (JavaScript, Manifest V3)
@@ -87,10 +86,10 @@ Building high-traffic distributed systems for sports data, fintech, security, an
 - **[document-ai](https://github.com/angelospanag/document-ai)** — PDF/DOCX summarization & Q&A via local LLM (Ollama)
 - **[fastapi-kafka-websockets](https://github.com/angelospanag/fastapi-kafka-websockets)** ![stars](https://img.shields.io/github/stars/angelospanag/fastapi-kafka-websockets?style=social) / **[go-kafka-websockets](https://github.com/angelospanag/go-kafka-websockets)** — Kafka → WebSocket → UI pipelines
 - **[python-fastapi-cognito-jwt-verification](https://github.com/angelospanag/python-fastapi-cognito-jwt-verification)** ![stars](https://img.shields.io/github/stars/angelospanag/python-fastapi-cognito-jwt-verification?style=social) / **[go-gin-cognito-jwt-verification](https://github.com/angelospanag/go-gin-cognito-jwt-verification)** — Cognito JWT verification examples
-- **[companies-house-neo4j-python](https://github.com/angelospanag/companies-house-neo4j-python)** — UK company ownership graphs in Neo4j
+- **[companies-house-neo4j-go](https://github.com/angelospanag/companies-house-neo4j-go)** — UK company ownership graphs in Neo4j, following corporate officers and PSCs recursively (Go 1.27 + Neo4j driver v6)
 - **[throttle-api-using-kafka-poc](https://github.com/angelospanag/throttle-api-using-kafka-poc)** ![stars](https://img.shields.io/github/stars/angelospanag/throttle-api-using-kafka-poc?style=social) — API throttling with Kafka
 - **[vite-tanstack-orval-example](https://github.com/angelospanag/vite-tanstack-orval-example)** — Vite + TanStack Router/Query + Orval
-- **[image-mosaic-generator](https://github.com/angelospanag/image-mosaic-generator)** — photo mosaics from smaller images
+- **[image-mosaic-generator](https://github.com/angelospanag/image-mosaic-generator)** — photo mosaics from smaller images, built in parallel on every CPU core (Go 1.27)
 
 **Archival**
 
