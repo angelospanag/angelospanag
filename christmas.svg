@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" role="img" aria-label="Merry Christmas from Angelos: snow falling under twinkling fairy lights">
+<style>
+.f{fill:#fff;animation:fall linear infinite}
+.b{animation:twinkle 1.6s ease-in-out infinite alternate}
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-anchor:middle}
+@keyframes fall{from{transform:translate(0,-240px)}to{transform:translate(24px,240px)}}
+@keyframes twinkle{from{opacity:.35}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.f,.b{animation:none}}
+</style>
+<defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#0b1026"/><stop offset="1" stop-color="#24365c"/></linearGradient><clipPath id="c"><rect width="1000" height="240" rx="14"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1000" height="240" fill="url(#s)"/>
+<g transform="translate(70 222) scale(1.1)" fill="#1d5c3f"><path d="M0-110 28-62H-28zM0-84 38-28H-38zM0-52 48 6H-48z"/><path fill="#5b3a29" d="M-6 6H6V20H-6z"/></g>
+<g transform="translate(160 222) scale(0.8)" fill="#1d5c3f"><path d="M0-110 28-62H-28zM0-84 38-28H-38zM0-52 48 6H-48z"/><path fill="#5b3a29" d="M-6 6H6V20H-6z"/></g>
+<g transform="translate(850 222) scale(0.85)" fill="#1d5c3f"><path d="M0-110 28-62H-28zM0-84 38-28H-38zM0-52 48 6H-48z"/><path fill="#5b3a29" d="M-6 6H6V20H-6z"/></g>
+<g transform="translate(935 222) scale(1.15)" fill="#1d5c3f"><path d="M0-110 28-62H-28zM0-84 38-28H-38zM0-52 48 6H-48z"/><path fill="#5b3a29" d="M-6 6H6V20H-6z"/></g>
+<path d="M0 14Q100 58 200 14Q300 58 400 14Q500 58 600 14Q700 58 800 14Q900 58 1000 14" fill="none" stroke="#3f6b4f" stroke-width="3"/>
+<ellipse class="b" cx="24" cy="32" rx="6" ry="9" fill="#ef4444" style="animation-delay:-0.00s"/>
+<ellipse class="b" cx="62" cy="42" rx="6" ry="9" fill="#facc15" style="animation-delay:-0.37s"/>
+<ellipse class="b" cx="100" cy="45" rx="6" ry="9" fill="#22c55e" style="animation-delay:-0.74s"/>
+<ellipse class="b" cx="138" cy="42" rx="6" ry="9" fill="#3b82f6" style="animation-delay:-1.11s"/>
+<ellipse class="b" cx="176" cy="32" rx="6" ry="9" fill="#ef4444" style="animation-delay:-1.48s"/>
+<ellipse class="b" cx="224" cy="32" rx="6" ry="9" fill="#facc15" style="animation-delay:-1.85s"/>
+<ellipse class="b" cx="262" cy="42" rx="6" ry="9" fill="#22c55e" style="animation-delay:-2.22s"/>
+<ellipse class="b" cx="300" cy="45" rx="6" ry="9" fill="#3b82f6" style="animation-delay:-2.59s"/>
+<ellipse class="b" cx="338" cy="42" rx="6" ry="9" fill="#ef4444" style="animation-delay:-2.96s"/>
+<ellipse class="b" cx="376" cy="32" rx="6" ry="9" fill="#facc15" style="animation-delay:-0.13s"/>
+<ellipse class="b" cx="424" cy="32" rx="6" ry="9" fill="#22c55e" style="animation-delay:-0.50s"/>
+<ellipse class="b" cx="462" cy="42" rx="6" ry="9" fill="#3b82f6" style="animation-delay:-0.87s"/>
+<ellipse class="b" cx="500" cy="45" rx="6" ry="9" fill="#ef4444" style="animation-delay:-1.24s"/>
+<ellipse class="b" cx="538" cy="42" rx="6" ry="9" fill="#facc15" style="animation-delay:-1.61s"/>
+<ellipse class="b" cx="576" cy="32" rx="6" ry="9" fill="#22c55e" style="animation-delay:-1.98s"/>
+<ellipse class="b" cx="624" cy="32" rx="6" ry="9" fill="#3b82f6" style="animation-delay:-2.35s"/>
+<ellipse class="b" cx="662" cy="42" rx="6" ry="9" fill="#ef4444" style="animation-delay:-2.72s"/>
+<ellipse class="b" cx="700" cy="45" rx="6" ry="9" fill="#facc15" style="animation-delay:-3.09s"/>
+<ellipse class="b" cx="738" cy="42" rx="6" ry="9" fill="#22c55e" style="animation-delay:-0.26s"/>
+<ellipse class="b" cx="776" cy="32" rx="6" ry="9" fill="#3b82f6" style="animation-delay:-0.63s"/>
+<ellipse class="b" cx="824" cy="32" rx="6" ry="9" fill="#ef4444" style="animation-delay:-1.00s"/>
+<ellipse class="b" cx="862" cy="42" rx="6" ry="9" fill="#facc15" style="animation-delay:-1.37s"/>
+<ellipse class="b" cx="900" cy="45" rx="6" ry="9" fill="#22c55e" style="animation-delay:-1.74s"/>
+<ellipse class="b" cx="938" cy="42" rx="6" ry="9" fill="#3b82f6" style="animation-delay:-2.11s"/>
+<ellipse class="b" cx="976" cy="32" rx="6" ry="9" fill="#ef4444" style="animation-delay:-2.48s"/>
+<text x="500" y="132" font-size="40" font-weight="700" fill="#fff">Merry Christmas!</text><text x="500" y="170" font-size="19" fill="#cbd5e1">🎸 Come play the lights at angelospanag.me</text>
+<path d="M0 222Q250 204 500 220T1000 214V240H0z" fill="#f1f5f9"/>
+<circle class="f" cx="837" cy="44" r="3.0" opacity="0.51" style="animation-duration:11.7s;animation-delay:-7.8s"/>
+<circle class="f" cx="753" cy="36" r="2.4" opacity="0.80" style="animation-duration:6.7s;animation-delay:-5.2s"/>
+<circle class="f" cx="863" cy="237" r="1.2" opacity="0.68" style="animation-duration:9.5s;animation-delay:-9.1s"/>
+<circle class="f" cx="433" cy="73" r="2.9" opacity="0.45" style="animation-duration:11.9s;animation-delay:-9.1s"/>
+<circle class="f" cx="141" cy="78" r="1.6" opacity="0.70" style="animation-duration:12.7s;animation-delay:-4.7s"/>
+<circle class="f" cx="923" cy="76" r="2.8" opacity="0.44" style="animation-duration:13.1s;animation-delay:-1.3s"/>
+<circle class="f" cx="795" cy="197" r="3.0" opacity="0.87" style="animation-duration:11.3s;animation-delay:-3.0s"/>
+<circle class="f" cx="923" cy="22" r="2.0" opacity="0.48" style="animation-duration:11.9s;animation-delay:-1.7s"/>
+<circle class="f" cx="664" cy="234" r="1.3" opacity="0.68" style="animation-duration:9.8s;animation-delay:-9.8s"/>
+<circle class="f" cx="523" cy="58" r="2.3" opacity="0.54" style="animation-duration:12.1s;animation-delay:-7.8s"/>
+<circle class="f" cx="379" cy="191" r="1.8" opacity="0.66" style="animation-duration:11.2s;animation-delay:-9.3s"/>
+<circle class="f" cx="169" cy="138" r="1.9" opacity="0.88" style="animation-duration:8.0s;animation-delay:-2.0s"/>
+<circle class="f" cx="39" cy="108" r="1.6" opacity="0.65" style="animation-duration:9.0s;animation-delay:-6.9s"/>
+<circle class="f" cx="989" cy="171" r="2.6" opacity="0.70" style="animation-duration:6.3s;animation-delay:-3.6s"/>
+<circle class="f" cx="384" cy="53" r="1.6" opacity="0.56" style="animation-duration:9.3s;animation-delay:-3.1s"/>
+<circle class="f" cx="794" cy="154" r="1.0" opacity="0.54" style="animation-duration:13.3s;animation-delay:-7.2s"/>
+<circle class="f" cx="408" cy="152" r="2.8" opacity="0.55" style="animation-duration:11.5s;animation-delay:-4.4s"/>
+<circle class="f" cx="305" cy="173" r="1.8" opacity="0.41" style="animation-duration:12.1s;animation-delay:-5.6s"/>
+<circle class="f" cx="780" cy="203" r="2.1" opacity="0.89" style="animation-duration:6.5s;animation-delay:-1.4s"/>
+<circle class="f" cx="159" cy="12" r="2.6" opacity="0.43" style="animation-duration:9.6s;animation-delay:-8.9s"/>
+<circle class="f" cx="695" cy="12" r="2.8" opacity="0.84" style="animation-duration:10.5s;animation-delay:-1.1s"/>
+<circle class="f" cx="124" cy="121" r="1.2" opacity="0.84" style="animation-duration:7.5s;animation-delay:-3.7s"/>
+<circle class="f" cx="240" cy="157" r="1.9" opacity="0.76" style="animation-duration:11.6s;animation-delay:-4.8s"/>
+<circle class="f" cx="843" cy="200" r="1.7" opacity="0.51" style="animation-duration:13.9s;animation-delay:-2.1s"/>
+<circle class="f" cx="967" cy="68" r="2.7" opacity="0.53" style="animation-duration:7.1s;animation-delay:-4.4s"/>
+<circle class="f" cx="293" cy="179" r="2.2" opacity="0.92" style="animation-duration:8.0s;animation-delay:-1.9s"/>
+<circle class="f" cx="44" cy="51" r="3.0" opacity="0.71" style="animation-duration:8.2s;animation-delay:-3.9s"/>
+<circle class="f" cx="755" cy="165" r="1.3" opacity="0.43" style="animation-duration:8.7s;animation-delay:-1.5s"/>
+<circle class="f" cx="728" cy="54" r="1.5" opacity="0.57" style="animation-duration:12.5s;animation-delay:-8.5s"/>
+<circle class="f" cx="223" cy="79" r="1.5" opacity="0.92" style="animation-duration:12.0s;animation-delay:-6.6s"/>
+<circle class="f" cx="227" cy="152" r="2.1" opacity="0.91" style="animation-duration:13.5s;animation-delay:-4.9s"/>
+<circle class="f" cx="814" cy="229" r="2.0" opacity="0.58" style="animation-duration:7.8s;animation-delay:-0.7s"/>
+<circle class="f" cx="924" cy="86" r="1.9" opacity="0.71" style="animation-duration:9.6s;animation-delay:-2.3s"/>
+<circle class="f" cx="509" cy="232" r="2.7" opacity="0.57" style="animation-duration:6.9s;animation-delay:-5.4s"/>
+<circle class="f" cx="575" cy="86" r="1.4" opacity="0.79" style="animation-duration:12.7s;animation-delay:-8.7s"/>
+<circle class="f" cx="124" cy="27" r="2.7" opacity="0.89" style="animation-duration:7.7s;animation-delay:-4.0s"/>
+<circle class="f" cx="702" cy="38" r="2.0" opacity="0.65" style="animation-duration:10.9s;animation-delay:-9.5s"/>
+<circle class="f" cx="844" cy="34" r="2.2" opacity="0.89" style="animation-duration:7.3s;animation-delay:-0.6s"/>
+<circle class="f" cx="-15" cy="122" r="2.0" opacity="0.93" style="animation-duration:9.9s;animation-delay:-4.8s"/>
+<circle class="f" cx="724" cy="202" r="1.7" opacity="0.45" style="animation-duration:13.3s;animation-delay:-8.5s"/>
+<circle class="f" cx="619" cy="43" r="2.2" opacity="0.82" style="animation-duration:6.9s;animation-delay:-6.6s"/>
+<circle class="f" cx="158" cy="101" r="2.9" opacity="0.54" style="animation-duration:7.6s;animation-delay:-3.6s"/>
+<circle class="f" cx="43" cy="129" r="1.6" opacity="0.66" style="animation-duration:9.1s;animation-delay:-6.7s"/>
+<circle class="f" cx="230" cy="155" r="2.1" opacity="0.82" style="animation-duration:11.3s;animation-delay:-0.0s"/>
+<circle class="f" cx="666" cy="134" r="2.0" opacity="0.69" style="animation-duration:8.2s;animation-delay:-5.1s"/>
+<circle class="f" cx="831" cy="187" r="2.8" opacity="0.72" style="animation-duration:11.9s;animation-delay:-2.0s"/>
+<circle class="f" cx="859" cy="185" r="2.2" opacity="0.47" style="animation-duration:9.0s;animation-delay:-1.4s"/>
+<circle class="f" cx="411" cy="45" r="2.9" opacity="0.53" style="animation-duration:11.2s;animation-delay:-10.4s"/>
+<circle class="f" cx="954" cy="186" r="1.4" opacity="0.53" style="animation-duration:11.0s;animation-delay:-9.5s"/>
+<circle class="f" cx="494" cy="179" r="2.2" opacity="0.80" style="animation-duration:9.5s;animation-delay:-4.9s"/>
+<circle class="f" cx="716" cy="30" r="2.4" opacity="0.84" style="animation-duration:8.2s;animation-delay:-1.2s"/>
+<circle class="f" cx="912" cy="45" r="2.1" opacity="0.56" style="animation-duration:6.0s;animation-delay:-0.8s"/>
+<circle class="f" cx="55" cy="203" r="2.5" opacity="0.83" style="animation-duration:8.1s;animation-delay:-1.2s"/>
+<circle class="f" cx="79" cy="204" r="3.0" opacity="0.92" style="animation-duration:8.6s;animation-delay:-7.2s"/>
+<circle class="f" cx="487" cy="28" r="1.1" opacity="0.74" style="animation-duration:10.9s;animation-delay:-10.5s"/>
+<circle class="f" cx="406" cy="125" r="2.8" opacity="0.56" style="animation-duration:13.8s;animation-delay:-10.2s"/>
+<circle class="f" cx="423" cy="94" r="1.3" opacity="0.48" style="animation-duration:10.8s;animation-delay:-3.2s"/>
+<circle class="f" cx="815" cy="2" r="2.5" opacity="0.48" style="animation-duration:13.9s;animation-delay:-8.0s"/>
+<circle class="f" cx="904" cy="213" r="3.0" opacity="0.75" style="animation-duration:13.4s;animation-delay:-0.4s"/>
+<circle class="f" cx="663" cy="143" r="2.8" opacity="0.49" style="animation-duration:8.0s;animation-delay:-7.1s"/>
+<circle class="f" cx="585" cy="29" r="1.7" opacity="0.68" style="animation-duration:10.6s;animation-delay:-8.0s"/>
+<circle class="f" cx="634" cy="171" r="1.7" opacity="0.58" style="animation-duration:11.4s;animation-delay:-11.2s"/>
+<circle class="f" cx="551" cy="232" r="2.7" opacity="0.80" style="animation-duration:11.4s;animation-delay:-11.1s"/>
+<circle class="f" cx="924" cy="138" r="1.9" opacity="0.62" style="animation-duration:9.1s;animation-delay:-0.4s"/>
+<circle class="f" cx="973" cy="91" r="2.9" opacity="0.47" style="animation-duration:13.1s;animation-delay:-6.0s"/>
+<circle class="f" cx="625" cy="38" r="2.3" opacity="0.41" style="animation-duration:13.9s;animation-delay:-10.1s"/>
+<circle class="f" cx="637" cy="162" r="1.2" opacity="0.89" style="animation-duration:10.7s;animation-delay:-8.2s"/>
+<circle class="f" cx="215" cy="55" r="2.4" opacity="0.91" style="animation-duration:13.1s;animation-delay:-7.5s"/>
+<circle class="f" cx="430" cy="58" r="2.0" opacity="0.93" style="animation-duration:7.9s;animation-delay:-5.4s"/>
+<circle class="f" cx="914" cy="211" r="1.8" opacity="0.40" style="animation-duration:7.6s;animation-delay:-5.1s"/>
+</g></svg>

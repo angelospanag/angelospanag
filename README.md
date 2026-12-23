@@ -1,3 +1,5 @@
+<p align="center"><a href="https://www.angelospanag.me/"><img src="christmas.svg" alt="Merry Christmas! Come play the lights at angelospanag.me" width="100%"/></a></p>
+
 <h1 align="center">Hi 👋, I'm Angelos Panagiotopoulos</h1>
 <h3 align="center">Senior Backend Engineer · Go & Python · AWS</h3>
 
