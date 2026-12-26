@@ -71,7 +71,7 @@ Building high-traffic distributed systems for sports data, fintech, security, an
 
 **Active**
 
-- **[goggles](https://github.com/angelospanag/goggles)** — native GOG.com client for macOS, Windows and Linux, built from scratch down to the download/manifest engine, and featured in the [mygo showcase](https://mygo.run/showcase) (Go 1.27 + [mygo](https://mygo.run) native UI). [Download](https://github.com/angelospanag/goggles/releases/latest)
+- **[goggles](https://github.com/angelospanag/goggles)** — native GOG.com client for macOS, Windows and Linux, built from scratch down to the download/manifest engine, and featured in the [MyGo showcase](https://mygo.run/showcase) (Go 1.27 + [MyGo](https://mygo.run) native UI). [Download](https://github.com/angelospanag/goggles/releases/latest)
 - **[diktyon](https://github.com/angelospanag/diktyon)** — UK corporate intelligence graph explorer, mapping company officers and PSCs as an interactive corkboard (Go 1.27/Huma/Redis + Next.js/Bun 1.5).
 - **[riffle](https://github.com/angelospanag/riffle)** — self-hosted RSS aggregator (Go 1.27/Huma/PostgreSQL + Next.js/Bun 1.5)
 - **[panoptes](https://github.com/angelospanag/panoptes)** — a privacy/surveillance art piece showing visitors exactly what their browser silently reveals about them (vanilla JS, zero third-party calls).
